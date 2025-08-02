@@ -1,0 +1,23 @@
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+.netbeans/
+
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Others
+*.log
+*.class
+.DS_Store
+.idea/
+*.iml
+*.ipr
+*.iws
+out/

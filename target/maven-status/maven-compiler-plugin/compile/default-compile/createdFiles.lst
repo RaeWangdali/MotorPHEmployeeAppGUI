@@ -1,0 +1,6 @@
+com\motorph\motorphemployeeappgui\gui\LoginScreen.class
+com\motorph\motorphemployeeappgui\gui\EmployeeViewerGUI.class
+com\motorph\motorphemployeeappgui\util\AuthManager.class
+com\motorph\motorphemployeeappgui\model\Employee.class
+com\motorph\motorphemployeeappgui\util\EmployeeManager.class
+com\motorph\motorphemployeeappgui\MotorPHEmployeeAppGUI.class
